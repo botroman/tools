@@ -67,9 +67,13 @@ export default function ImagePasteHandler() {
 
       <p class="text-center text-gray-600 dark:text-neutral-400">
         {"Paste an image with "}
-        <kbd class="rounded bg-gray-200 px-1.5 py-0.5 text-gray-800 dark:bg-neutral-800 dark:text-neutral-200">Ctrl+V</kbd>
+        <kbd class="rounded bg-gray-200 px-1.5 py-0.5 text-gray-800 dark:bg-neutral-800 dark:text-neutral-200">
+          Ctrl+V
+        </kbd>
         {" / "}
-        <kbd class="rounded bg-gray-200 px-1.5 py-0.5 text-gray-800 dark:bg-neutral-800 dark:text-neutral-200">Cmd+V</kbd>
+        <kbd class="rounded bg-gray-200 px-1.5 py-0.5 text-gray-800 dark:bg-neutral-800 dark:text-neutral-200">
+          Cmd+V
+        </kbd>
       </p>
 
       <Show when={image()}>

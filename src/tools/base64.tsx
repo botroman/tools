@@ -23,11 +23,12 @@ export default function () {
 
   return (
     <div class="flex flex-col gap-4">
-      <label class="flex flex-col gap-2">
+      <label class="flex flex-col gap-2" for="base64-input">
         <span class="text-sm font-medium text-neutral-700 dark:text-neutral-300">
           {isEncoding() ? "Text" : "Base64"}
         </span>
         <Textarea
+          id="base64-input"
           value={text()}
           onInput={(e) => setText(e.target.value)}
           placeholder={
@@ -36,11 +37,17 @@ export default function () {
           rows={8}
         />
       </label>
-      <label class="flex flex-col gap-2">
+      <label class="flex flex-col gap-2" for="base64-output">
         <span class="text-sm font-medium text-neutral-700 dark:text-neutral-300">
           {isEncoding() ? "Base64 output" : "Decoded text"}
         </span>
-        <Textarea value={result()} readOnly placeholder="Output" rows={8} />
+        <Textarea
+          id="base64-output"
+          value={result()}
+          readOnly
+          placeholder="Output"
+          rows={8}
+        />
       </label>
       <div class="flex justify-start">
         <Button
